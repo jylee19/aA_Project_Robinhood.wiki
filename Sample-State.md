@@ -4,16 +4,16 @@
       1: {
         id: 1,
         username: "bullish_bear",
-        portfolio_id: 1,
-        total_trades_made: 200
-        trades_made_today: 10
+        portfolioId: 1,
+        totalTradesMade: 200
+        tradesMadeToday: 10
       },
       2: {
         id: 2,
         username: "day_trader",
-        portfolio_id: 2,
-        total_trades_made: 40
-        trades_made_today: 40
+        portfolioId: 2,
+        totalTradesMade: 40
+        tradesMadeToday: 40
       }
     },
     portfolio: {
@@ -29,24 +29,24 @@
     stocks: {
       1: {
         id: 1,
-        portfolio_id: 1, 2,
-        holder_id: 1,
-        number_trades: 4278
+        portfolioId: 1, 2,
+        holderId: 1,
+        numberTrades: 4278
       },
       2: {
         id: 2,
-        portfolio_id: 1,
-        holder_id: 2,
-        number_trades: 219
+        portfolioId: 1,
+        holderId: 2,
+        numberTrades: 219
     },
     holders: {
       1: {
         id: 1,
-        user_id: 1
+        userId: 1
       },
       2: {
         id: 2,
-        user_id: 2,
+        userId: 2,
     }
   },
   errors: {

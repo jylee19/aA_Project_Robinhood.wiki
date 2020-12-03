@@ -1,0 +1,20 @@
+* /
+  * Splash
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /profile/:userId
+  * UserShow
+* /profile/:userId/edit
+  * UserForm
+* /profile/:userId/:portfolioId
+  * PortfolioShow
+* /stock/:stockId
+  * StockShow
+* /stock/:stockId/new
+  * StockForm (Adding into Portfolio)
+* /profile/:userId/:holderId
+  * HolderShow
+* /profile/:stockId/destroy
+  * StockSell

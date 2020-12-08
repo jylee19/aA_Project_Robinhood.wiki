@@ -25,8 +25,8 @@
 |---------------|-----------|---------------------------|
 | id            | integer   | not null, primary key     |
 | user_id       | integer   | not null, indexed, unique |
-| value         | integer   | not null                  |
-| number_stocks | integer   | not null                  |
+| value         | float     | not null                  |
+| num_stocks    | integer   | not null                  |
 | created_at    | datetime  | not null                  |
 | updated_at    | datetime  | not null                  |
 
